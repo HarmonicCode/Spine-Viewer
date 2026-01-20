@@ -58,7 +58,6 @@ class RedBorderContainer extends Container {
   redBorderContainer.position.set(150, 150);
   app.stage.addChild(redBorderContainer);
 
-
   const sideContainer = new SideContainer();
   sideContainer.hide();
   app.stage.addChild(sideContainer);
@@ -93,6 +92,7 @@ class RedBorderContainer extends Container {
       
       closeButton.visible = true;
     } else {
+      console.warn(`Image not found: ${fileName}`);
     }
   });
 
@@ -105,9 +105,6 @@ class RedBorderContainer extends Container {
   });
   animationContainer.hide();
   app.stage.addChild(animationContainer);
-
-  // const animationContainerBorder = new Graphics();
-  // animationContainer.addChildAt(animationContainerBorder, 0);
 
   const animationNames = assets.empireSpineData.spineData.animations.map((a: any) => a.name);
   animationContainer.setAnimations(animationNames);
@@ -124,8 +121,18 @@ class RedBorderContainer extends Container {
   const startButton = new StartButton(() => {
     const empire = game.getEmpire();
     if (empire) {
+      if (empire.isAnimationPlaying()) {
+        return;
+      }
+      
       empire.show();
-      empire.play(animationNames[0], true);
+      
+      const lastAnimation = empire.getLastAnimation();
+      if (lastAnimation) {
+        empire.play(lastAnimation, true);
+      } else if (animationNames.length > 0) {
+        empire.play(animationNames[0], true);
+      }
     }
   });
   startButton.position.set(330, 600);
@@ -134,15 +141,19 @@ class RedBorderContainer extends Container {
 
   const stopButton = new StopButton(() => {
     const empire = game.getEmpire();
-    if (empire) empire.stop();
+    if (empire) {
+      empire.stop();
+    }
   });
   stopButton.position.set(530, 600);
   stopButton.visible = false;
   app.stage.addChild(stopButton);
 
-   const finishButton = new FinishButton(() => {
+  const finishButton = new FinishButton(() => {
     const empire = game.getEmpire();
-    if (empire) empire.hide();
+    if (empire) {
+      empire.hide();
+    }
   });
   finishButton.position.set(730, 600);
   finishButton.visible = false;
@@ -151,9 +162,14 @@ class RedBorderContainer extends Container {
   const resetButton = new ResetButton(() => {
     const empire = game.getEmpire();
     if (empire) {
-      empire.stop();
-      empire.play(animationNames[0], true);
       empire.show();
+      
+      const lastAnimation = empire.getLastAnimation();
+      if (lastAnimation) {
+        empire.play(lastAnimation, true);
+      } else if (animationNames.length > 0) {
+        empire.play(animationNames[0], true);
+      }
     }
   });
   resetButton.position.set(930, 600);
@@ -163,11 +179,10 @@ class RedBorderContainer extends Container {
   const closeButton = new FinishButton(() => {
     console.log("Close clicked");
 
-    // Agar animation mode open hai → sirf empire band karo
+    // 如果在动画模式
     if (isAnimationContainerOpen) {
       const empire = game.getEmpire();
       if (empire) {
-        empire.stop();
         empire.hide();
       }
       return;
@@ -249,7 +264,11 @@ class RedBorderContainer extends Container {
     if (isAnimationContainerOpen) {
       animationContainer.hide();
       animationContainer.hitArea = null;
-      if (game.getEmpire()) game.getEmpire()!.hide();
+      
+      const empire = game.getEmpire();
+      if (empire) {
+        empire.hide();
+      }
       
       isAnimationContainerOpen = false;
       
@@ -257,9 +276,6 @@ class RedBorderContainer extends Container {
       stopButton.visible = false;
       finishButton.visible = false;
       resetButton.visible = false;
-      
-      const empire = game.getEmpire();
-      if (empire) empire.hide();
       
       closeButton.visible = true;
     } else {
@@ -278,7 +294,13 @@ class RedBorderContainer extends Container {
       const empire = game.getEmpire();
       if (empire) {
         empire.show();
-        empire.play(animationNames[0], true);
+        
+        const lastAnimation = empire.getLastAnimation();
+        if (lastAnimation) {
+          empire.play(lastAnimation, true);
+        } else if (animationNames.length > 0) {
+          empire.play(animationNames[0], true);
+        }
       }
     }
   });
@@ -307,13 +329,6 @@ class RedBorderContainer extends Container {
       sideContainerBorder.lineStyle(3, 0xFF0000);
       sideContainerBorder.drawRect(sideBounds.x, sideBounds.y, sideBounds.width, sideBounds.height);
     }
-    
-    // if (animationContainerBorder) {
-    //   animationContainerBorder.clear();
-    //   const animBounds = animationContainer.getBounds();
-    //   animationContainerBorder.lineStyle(3, 0xFF0000);
-    //   animationContainerBorder.drawRect(animBounds.x, animBounds.y, animBounds.width, animBounds.height);
-    // }
   });
 
   app.ticker.add((delta) => {
@@ -326,8 +341,4 @@ class RedBorderContainer extends Container {
   const sideBounds = sideContainer.getBounds();
   sideContainerBorder.lineStyle(3, 0xFF0000);
   sideContainerBorder.drawRect(sideBounds.x, sideBounds.y, sideBounds.width, sideBounds.height);
-  
-  const animBounds = animationContainer.getBounds();
-  // animationContainerBorder.lineStyle(3, 0xFF0000);
-  // animationContainerBorder.drawRect(animBounds.x, animBounds.y, animBounds.width, animBounds.height);
 })();

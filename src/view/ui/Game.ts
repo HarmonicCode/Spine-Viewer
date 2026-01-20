@@ -87,9 +87,12 @@ export class Game extends Container {
       this.preview.x = width / 2;
       this.preview.y = height / 2;
       
-     
-      
-      this.preview.scale.set(scale);
+      const texture = this.preview.texture;
+      const previewScale = Math.min(
+        width / texture.width,
+        height / texture.height
+      ) * 0.5;
+      this.preview.scale.set(previewScale);
     }
   }
 

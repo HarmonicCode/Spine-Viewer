@@ -5,6 +5,8 @@ export class Empire {
   private spine: Spine;
   private isVisible: boolean = false;
   private animationSpeed: number = 0.01;
+  private lastAnimationName: string | null = null;
+  private isPlaying: boolean = false;
 
   constructor(spineData: any) {
     this.spine = new Spine(spineData.spineData);
@@ -19,13 +21,17 @@ export class Empire {
     if (this.spine.state.hasAnimation(animationName)) {
       this.spine.state.setAnimation(0, animationName, loop);
       this.currentAnimation = animationName;
+      this.lastAnimationName = animationName;
       this.spine.state.timeScale = this.animationSpeed;
+      this.isPlaying = true;
     } else {
+      console.warn(`Animation ${animationName} not found`);
     }
   }
 
   stop(): void {
     this.spine.state.clearTracks();
+    this.isPlaying = false;
   }
 
   show(): void {
@@ -36,6 +42,21 @@ export class Empire {
   hide(): void {
     this.spine.visible = false;
     this.isVisible = false;
+    this.isPlaying = false;
+  }
+
+  resume(): void {
+    if (this.lastAnimationName && !this.isPlaying) {
+      this.play(this.lastAnimationName, true);
+    }
+  }
+
+  isAnimationPlaying(): boolean {
+    return this.isPlaying;
+  }
+
+  getLastAnimation(): string | null {
+    return this.lastAnimationName;
   }
 
   resize(w: number, h: number): void {
@@ -73,12 +94,14 @@ export class Empire {
   pauseAnimation(): void {
     if (this.spine.state) {
       this.spine.state.timeScale = 0;
+      this.isPlaying = false;
     }
   }
 
   resumeAnimation(): void {
     if (this.spine.state) {
       this.spine.state.timeScale = this.animationSpeed;
+      this.isPlaying = true;
     }
   }
 }
