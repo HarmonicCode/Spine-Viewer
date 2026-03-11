@@ -14,7 +14,7 @@ export interface LoadedAssets {
 
 export class AssetsLoader {
   private static readonly additionalAssets: string[] = [
-    "/assets/ANIMATION/Game_Animation.json",
+    "/assets/ANIMATION/UI_animation.json",
   ];
 
   private static isInitialized = false;
@@ -59,7 +59,7 @@ export class AssetsLoader {
     await Assets.load(this.additionalAssets);
 
     const empireSpineData = Assets.cache.get(
-      "/assets/ANIMATION/Game_Animation.json"
+      "/assets/ANIMATION/UI_animation.json"
     ) as SpineData;
 
     return { empireSpineData };

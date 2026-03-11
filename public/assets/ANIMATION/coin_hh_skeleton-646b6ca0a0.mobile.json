@@ -1,0 +1,317 @@
+{
+"skeleton": {
+	"hash": "6+XNGEPAXys",
+	"spine": "4.1-from-4.2.43",
+	"x": 374.27,
+	"y": 481.14,
+	"width": 298,
+	"height": 297,
+	"images": "./Images/",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "coin_fly", "parent": "root", "x": 523.27, "y": 629.64 },
+	{ "name": "coin_fly_shadow", "parent": "root", "x": 523.27, "y": 629.64 },
+	{ "name": "fx", "parent": "root" },
+	{ "name": "smoke_a", "parent": "fx", "x": 530.43, "y": 630.78 },
+	{ "name": "smoke_b", "parent": "fx", "x": 528.64, "y": 639.74 }
+],
+"slots": [
+	{ "name": "smoke_fx", "bone": "smoke_a", "attachment": "smoke_fx" },
+	{ "name": "smoke_fx_2", "bone": "smoke_b", "attachment": "smoke_fx_2", "blend": "screen" },
+	{ "name": "coin_fly_shadow", "bone": "coin_fly_shadow", "color": "00134544", "attachment": "hum_to_hum_coin_0" },
+	{ "name": "coin_fly", "bone": "coin_fly", "attachment": "hum_to_hum_coin_0" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"coin_fly": {
+				"hum_to_hum_coin_0": { "width": 298, "height": 297 },
+				"hum_to_hum_coin_1": { "width": 298, "height": 297 },
+				"hum_to_hum_coin_2": { "width": 293, "height": 296 },
+				"hum_to_hum_coin_3": { "width": 288, "height": 294 },
+				"hum_to_hum_coin_4": { "width": 297, "height": 268 },
+				"hum_to_hum_coin_5": { "width": 282, "height": 275 },
+				"hum_to_hum_coin_6": { "width": 254, "height": 274 },
+				"hum_to_hum_coin_7": { "width": 298, "height": 297 },
+				"hum_to_hum_coin_8": { "width": 296, "height": 297 },
+				"hum_to_hum_coin_9": { "width": 264, "height": 295 },
+				"hum_to_hum_coin_10": { "width": 240, "height": 285 },
+				"hum_to_hum_coin_11": { "width": 295, "height": 238 },
+				"hum_to_hum_coin_12": { "width": 274, "height": 272 },
+				"hum_to_hum_coin_13": { "width": 247, "height": 204 },
+				"hum_to_hum_coin_14": { "width": 295, "height": 297 },
+				"hum_to_hum_coin_15": { "width": 295, "height": 287 },
+				"hum_to_hum_coin_16": { "width": 248, "height": 297 },
+				"hum_to_hum_coin_17": { "width": 272, "height": 285 },
+				"hum_to_hum_coin_18": { "width": 253, "height": 269 },
+				"hum_to_hum_coin_19": { "width": 238, "height": 246 },
+				"hum_to_hum_coin_20": { "width": 291, "height": 295 },
+				"hum_to_hum_coin_21": { "width": 295, "height": 182 },
+				"hum_to_hum_coin_22": { "width": 260, "height": 272 },
+				"hum_to_hum_coin_23": { "width": 263, "height": 278 },
+				"hum_to_hum_coin_24": { "width": 244, "height": 259 },
+				"hum_to_hum_coin_25": { "width": 235, "height": 231 },
+				"hum_to_hum_coin_26": { "width": 293, "height": 157 },
+				"hum_to_hum_coin_27": { "width": 237, "height": 245 },
+				"hum_to_hum_coin_28": { "width": 246, "height": 229 },
+				"hum_to_hum_coin_29": { "width": 239, "height": 215 },
+				"hum_to_hum_coin_30": { "width": 281, "height": 290 },
+				"hum_to_hum_coin_31": { "width": 271, "height": 241 },
+				"hum_to_hum_coin_32": { "width": 273, "height": 206 },
+				"hum_to_hum_coin_33": { "width": 259, "height": 212 },
+				"hum_to_hum_coin_34": { "width": 239, "height": 212 },
+				"hum_to_hum_coin_35": { "width": 290, "height": 108 },
+				"hum_to_hum_coin_36": { "width": 285, "height": 128 },
+				"hum_to_hum_coin_37": { "width": 284, "height": 190 }
+			},
+			"coin_fly_shadow": {
+				"hum_to_hum_coin_0": { "width": 298, "height": 297 },
+				"hum_to_hum_coin_1": { "width": 298, "height": 297 },
+				"hum_to_hum_coin_2": { "width": 293, "height": 296 },
+				"hum_to_hum_coin_3": { "width": 288, "height": 294 },
+				"hum_to_hum_coin_4": { "width": 297, "height": 268 },
+				"hum_to_hum_coin_5": { "width": 282, "height": 275 },
+				"hum_to_hum_coin_6": { "width": 254, "height": 274 },
+				"hum_to_hum_coin_7": { "width": 298, "height": 297 },
+				"hum_to_hum_coin_8": { "width": 296, "height": 297 },
+				"hum_to_hum_coin_9": { "width": 264, "height": 295 },
+				"hum_to_hum_coin_10": { "width": 240, "height": 285 },
+				"hum_to_hum_coin_11": { "width": 295, "height": 238 },
+				"hum_to_hum_coin_12": { "width": 274, "height": 272 },
+				"hum_to_hum_coin_13": { "width": 247, "height": 204 },
+				"hum_to_hum_coin_14": { "width": 295, "height": 297 },
+				"hum_to_hum_coin_15": { "width": 295, "height": 287 },
+				"hum_to_hum_coin_16": { "width": 248, "height": 297 },
+				"hum_to_hum_coin_17": { "width": 272, "height": 285 },
+				"hum_to_hum_coin_18": { "width": 253, "height": 269 },
+				"hum_to_hum_coin_19": { "width": 238, "height": 246 },
+				"hum_to_hum_coin_20": { "width": 291, "height": 295 },
+				"hum_to_hum_coin_21": { "width": 295, "height": 182 },
+				"hum_to_hum_coin_22": { "width": 260, "height": 272 },
+				"hum_to_hum_coin_23": { "width": 263, "height": 278 },
+				"hum_to_hum_coin_24": { "width": 244, "height": 259 },
+				"hum_to_hum_coin_25": { "width": 235, "height": 231 },
+				"hum_to_hum_coin_26": { "width": 293, "height": 157 },
+				"hum_to_hum_coin_27": { "width": 237, "height": 245 },
+				"hum_to_hum_coin_28": { "width": 246, "height": 229 },
+				"hum_to_hum_coin_29": { "width": 239, "height": 215 },
+				"hum_to_hum_coin_30": { "width": 281, "height": 290 },
+				"hum_to_hum_coin_31": { "width": 271, "height": 241 },
+				"hum_to_hum_coin_32": { "width": 273, "height": 206 },
+				"hum_to_hum_coin_33": { "width": 259, "height": 212 },
+				"hum_to_hum_coin_34": { "width": 239, "height": 212 },
+				"hum_to_hum_coin_35": { "width": 290, "height": 108 },
+				"hum_to_hum_coin_36": { "width": 285, "height": 128 },
+				"hum_to_hum_coin_37": { "width": 284, "height": 190 }
+			},
+			"smoke_fx": {
+				"smoke_fx": { "width": 246, "height": 238 }
+			},
+			"smoke_fx_2": {
+				"smoke_fx_2": { "width": 247, "height": 252 }
+			}
+		}
+	}
+],
+"animations": {
+	"hum_to_hum": {
+		"slots": {
+			"coin_fly": {
+				"attachment": [
+					{ "time": 0.0333, "name": "hum_to_hum_coin_1" },
+					{ "time": 0.0667, "name": "hum_to_hum_coin_2" },
+					{ "time": 0.1, "name": "hum_to_hum_coin_3" },
+					{ "time": 0.1333, "name": "hum_to_hum_coin_4" },
+					{ "time": 0.1667, "name": "hum_to_hum_coin_5" },
+					{ "time": 0.2, "name": "hum_to_hum_coin_6" },
+					{ "time": 0.2333, "name": "hum_to_hum_coin_7" },
+					{ "time": 0.2667, "name": "hum_to_hum_coin_8" },
+					{ "time": 0.3, "name": "hum_to_hum_coin_9" },
+					{ "time": 0.3333, "name": "hum_to_hum_coin_10" },
+					{ "time": 0.3667, "name": "hum_to_hum_coin_11" },
+					{ "time": 0.4, "name": "hum_to_hum_coin_12" },
+					{ "time": 0.4333, "name": "hum_to_hum_coin_13" },
+					{ "time": 0.4667, "name": "hum_to_hum_coin_14" },
+					{ "time": 0.5, "name": "hum_to_hum_coin_15" },
+					{ "time": 0.5333, "name": "hum_to_hum_coin_16" },
+					{ "time": 0.5667, "name": "hum_to_hum_coin_17" },
+					{ "time": 0.6, "name": "hum_to_hum_coin_18" },
+					{ "time": 0.6333, "name": "hum_to_hum_coin_19" },
+					{ "time": 0.6667, "name": "hum_to_hum_coin_20" },
+					{ "time": 0.7, "name": "hum_to_hum_coin_21" },
+					{ "time": 0.7333, "name": "hum_to_hum_coin_22" },
+					{ "time": 0.7667, "name": "hum_to_hum_coin_23" },
+					{ "time": 0.8, "name": "hum_to_hum_coin_24" },
+					{ "time": 0.8333, "name": "hum_to_hum_coin_25" },
+					{ "time": 0.8667, "name": "hum_to_hum_coin_26" },
+					{ "time": 0.9, "name": "hum_to_hum_coin_27" },
+					{ "time": 0.9333, "name": "hum_to_hum_coin_28" },
+					{ "time": 0.9667, "name": "hum_to_hum_coin_29" },
+					{ "time": 1, "name": "hum_to_hum_coin_30" },
+					{ "time": 1.0333, "name": "hum_to_hum_coin_31" },
+					{ "time": 1.0667, "name": "hum_to_hum_coin_32" },
+					{ "time": 1.1, "name": "hum_to_hum_coin_33" },
+					{ "time": 1.1333, "name": "hum_to_hum_coin_34" },
+					{ "time": 1.1667, "name": "hum_to_hum_coin_35" },
+					{ "time": 1.2, "name": "hum_to_hum_coin_36" },
+					{ "time": 1.2333, "name": "hum_to_hum_coin_37" }
+				]
+			},
+			"coin_fly_shadow": {
+				"attachment": [
+					{ "time": 0.0333, "name": "hum_to_hum_coin_1" },
+					{ "time": 0.0667, "name": "hum_to_hum_coin_2" },
+					{ "time": 0.1, "name": "hum_to_hum_coin_3" },
+					{ "time": 0.1333, "name": "hum_to_hum_coin_4" },
+					{ "time": 0.1667, "name": "hum_to_hum_coin_5" },
+					{ "time": 0.2, "name": "hum_to_hum_coin_6" },
+					{ "time": 0.2333, "name": "hum_to_hum_coin_7" },
+					{ "time": 0.2667, "name": "hum_to_hum_coin_8" },
+					{ "time": 0.3, "name": "hum_to_hum_coin_9" },
+					{ "time": 0.3333, "name": "hum_to_hum_coin_10" },
+					{ "time": 0.3667, "name": "hum_to_hum_coin_11" },
+					{ "time": 0.4, "name": "hum_to_hum_coin_12" },
+					{ "time": 0.4333, "name": "hum_to_hum_coin_13" },
+					{ "time": 0.4667, "name": "hum_to_hum_coin_14" },
+					{ "time": 0.5, "name": "hum_to_hum_coin_15" },
+					{ "time": 0.5333, "name": "hum_to_hum_coin_16" },
+					{ "time": 0.5667, "name": "hum_to_hum_coin_17" },
+					{ "time": 0.6, "name": "hum_to_hum_coin_18" },
+					{ "time": 0.6333, "name": "hum_to_hum_coin_19" },
+					{ "time": 0.6667, "name": "hum_to_hum_coin_20" },
+					{ "time": 0.7, "name": "hum_to_hum_coin_21" },
+					{ "time": 0.7333, "name": "hum_to_hum_coin_22" },
+					{ "time": 0.7667, "name": "hum_to_hum_coin_23" },
+					{ "time": 0.8, "name": "hum_to_hum_coin_24" },
+					{ "time": 0.8333, "name": "hum_to_hum_coin_25" },
+					{ "time": 0.8667, "name": "hum_to_hum_coin_26" },
+					{ "time": 0.9, "name": "hum_to_hum_coin_27" },
+					{ "time": 0.9333, "name": "hum_to_hum_coin_28" },
+					{ "time": 0.9667, "name": "hum_to_hum_coin_29" },
+					{ "time": 1, "name": "hum_to_hum_coin_30" },
+					{ "time": 1.0333, "name": "hum_to_hum_coin_31" },
+					{ "time": 1.0667, "name": "hum_to_hum_coin_32" },
+					{ "time": 1.1, "name": "hum_to_hum_coin_33" },
+					{ "time": 1.1333, "name": "hum_to_hum_coin_34" },
+					{ "time": 1.1667, "name": "hum_to_hum_coin_35" },
+					{ "time": 1.2, "name": "hum_to_hum_coin_36" },
+					{ "time": 1.2333, "name": "hum_to_hum_coin_37" }
+				]
+			},
+			"smoke_fx": {
+				"rgba": [
+					{ "time": 1.1, "color": "ffffffff" },
+					{ "time": 1.8333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{},
+					{ "time": 1.1, "name": "smoke_fx" }
+				]
+			},
+			"smoke_fx_2": {
+				"rgba": [
+					{ "time": 1.1, "color": "ffffffff" },
+					{ "time": 1.8333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{},
+					{ "time": 1.1, "name": "smoke_fx_2" }
+				]
+			}
+		},
+		"bones": {
+			"coin_fly": {
+				"translate": [
+					{ "x": 23.33, "y": -13.61 }
+				],
+				"scale": [
+					{
+						"curve": [ 0.258, 1, 0.775, 2.914, 0.258, 1, 0.775, 2.914 ]
+					},
+					{ "time": 1.0333, "x": 2.914, "y": 2.914 },
+					{ "time": 1.1667 },
+					{ "time": 1.2333, "x": 1.1, "y": 1.1 },
+					{ "time": 1.3 }
+				]
+			},
+			"coin_fly_shadow": {
+				"translate": [
+					{ "x": 23.33, "y": -23.89 },
+					{ "time": 1.0333, "x": -367.35, "y": -541.37 },
+					{ "time": 1.1667, "x": 23.33, "y": -13.61 },
+					{ "time": 1.2333, "x": 23.33, "y": -23.89 }
+				],
+				"scale": [
+					{
+						"curve": [ 0.258, 1, 0.775, 1.174, 0.258, 1, 0.775, 1.174 ]
+					},
+					{ "time": 1.0333, "x": 1.174, "y": 1.174 },
+					{ "time": 1.1667 },
+					{ "time": 1.2333, "x": 1.17, "y": 1.17 },
+					{ "time": 1.3 }
+				]
+			},
+			"smoke_a": {
+				"rotate": [
+					{ "time": 1.1 },
+					{ "time": 1.2333, "value": 37.5 },
+					{ "time": 1.8333, "value": 50 }
+				],
+				"translate": [
+					{ "time": 1.1 },
+					{ "time": 1.2333, "x": 28.14, "y": -2.96 },
+					{ "time": 1.8333, "x": 28.14, "y": 16.62 }
+				],
+				"scale": [
+					{ "time": 1.1, "x": 0, "y": 0 },
+					{ "time": 1.2333, "x": 2.389, "y": 2.389 }
+				]
+			},
+			"smoke_b": {
+				"rotate": [
+					{ "time": 1.1 },
+					{ "time": 1.8333, "value": -40 }
+				],
+				"translate": [
+					{ "time": 1.1 },
+					{ "time": 1.8333, "x": 32.38 }
+				],
+				"scale": [
+					{ "time": 1.1, "x": 0, "y": 0 },
+					{ "time": 1.2667, "x": 2, "y": 2 }
+				]
+			}
+		}
+	},
+	"idle": {
+		"slots": {
+			"smoke_fx": {
+				"attachment": [
+					{}
+				]
+			},
+			"smoke_fx_2": {
+				"attachment": [
+					{}
+				]
+			}
+		},
+		"bones": {
+			"coin_fly": {
+				"translate": [
+					{ "x": 23.33, "y": -13.61 }
+				]
+			},
+			"coin_fly_shadow": {
+				"translate": [
+					{ "x": 23.33, "y": -23.89, "curve": "stepped" },
+					{ "time": 0.1667, "x": 23.33, "y": -23.89 }
+				]
+			}
+		}
+	}
+}
+}
