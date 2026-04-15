@@ -54,8 +54,8 @@ class RedBorderContainer extends Container {
 
   game.setup(assets.bgTexture, assets.empireSpineData); 
 
-  const redBorderContainer = new RedBorderContainer(1000, 400);
-  redBorderContainer.position.set(150, 150);
+  const redBorderContainer = new RedBorderContainer(1000, 500);
+  redBorderContainer.position.set(150, 130);
   app.stage.addChild(redBorderContainer);
 
   const sideContainer = new SideContainer();
@@ -135,7 +135,7 @@ class RedBorderContainer extends Container {
       }
     }
   });
-  startButton.position.set(330, 600);
+  startButton.position.set(330, 700);
   startButton.visible = false;
   app.stage.addChild(startButton);
 
@@ -145,7 +145,7 @@ class RedBorderContainer extends Container {
       empire.stop();
     }
   });
-  stopButton.position.set(530, 600);
+  stopButton.position.set(530, 700);
   stopButton.visible = false;
   app.stage.addChild(stopButton);
 
@@ -155,7 +155,7 @@ class RedBorderContainer extends Container {
       empire.hide();
     }
   });
-  finishButton.position.set(730, 600);
+  finishButton.position.set(730, 700);
   finishButton.visible = false;
   app.stage.addChild(finishButton);
 
@@ -172,7 +172,7 @@ class RedBorderContainer extends Container {
       }
     }
   });
-  resetButton.position.set(930, 600);
+  resetButton.position.set(930, 700);
   resetButton.visible = false;
   app.stage.addChild(resetButton);
 

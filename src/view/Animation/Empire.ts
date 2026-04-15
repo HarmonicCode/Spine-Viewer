@@ -60,8 +60,8 @@ export class Empire {
   }
 
   resize(w: number, h: number): void {
-    this.spine.scale.set(0.5);
-    this.spine.position.set(w / 2.7, h / 2 + 200);
+    this.spine.scale.set(0.3);
+    this.spine.position.set(w / 2.7, h / 2 + 10);
   }
 
   update(delta: number): void {
